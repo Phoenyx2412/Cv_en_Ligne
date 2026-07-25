@@ -170,3 +170,27 @@ body {
     color: white;
     text-decoration: none;
 }
+
+.footer {
+    min-height: 90px;
+    padding: 20px;
+    background-color: #17abb3;
+    color: white;
+    text-align: center;
+}
+
+.reseaux {
+    margin-bottom: 10px;
+}
+
+.reseaux a {
+    margin: 0 12px;
+    color: white;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+.footer p {
+    margin-top: 10px;
+    color: white;
+}
