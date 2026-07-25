@@ -21,6 +21,53 @@ body {
 
 .gauche {
     width: 320px;
+    background-color: #f0f0f0;
+    padding: 40px;
+}
+
+.gauche h3 {
+    color: #17abb3;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #d9d9d9;
+}
+
+.gauche h3:first-child {
+    margin-top: 0;
+}
+
+.competence {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.competence span:last-child {
+    color: #17abb3;
+}
+
+.ligne {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.gauche ul {
+    padding-left: 0;
+    margin-bottom: 25px;
+    list-style: none;
+}
+
+.gauche li {
+    margin-bottom: 8px;
+}
+
+.gauche li::before {
+    margin-right: 10px;
+    color: #17abb3;
+    font-size: 12px;
+    content: "■";
 }
 
 .droite {
