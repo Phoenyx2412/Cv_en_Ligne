@@ -209,3 +209,37 @@ body {
     margin-top: 10px;
     color: white;
 }
+
+.coordonnees a:hover {
+    text-decoration: underline;
+}
+
+.photo-profil {
+    transition: transform 0.3s;
+}
+
+.photo-profil:hover {
+    transform: scale(1.05);
+}
+
+.experience {
+    cursor: pointer;
+    transition:
+        background-color 0.3s,
+        border-left 0.3s,
+        padding-left 0.3s;
+}
+
+.experience:hover {
+    padding-left: 15px;
+    background-color: #ececec;
+    border-left: 6px solid #17abb3;
+}
+
+.reseaux a {
+    transition: opacity 0.3s;
+}
+
+.reseaux a:hover {
+    opacity: 0.6;
+}
