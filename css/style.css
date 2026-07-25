@@ -72,6 +72,46 @@ body {
 
 .droite {
     width: 840px;
+    padding: 40px;
+    background-color: white;
+}
+
+.droite h3 {
+    color: #17abb3;
+    margin-top: 35px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #d9d9d9;
+}
+
+.droite h3:first-child {
+    margin-top: 0;
+}
+
+.profil {
+    margin-bottom: 25px;
+    text-align: justify;
+    text-indent: 30px;
+    line-height: 1.6;
+}
+
+.experience {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 8px;
+    padding: 12px 10px;
+    border-left: 5px solid transparent;
+}
+
+.experience span {
+    color: #17abb3;
+    white-space: nowrap;
+}
+
+.experience em {
+    color: #555555;
+    font-size: 0.9em;
 }
 
 .header {
