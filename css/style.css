@@ -1,4 +1,19 @@
-* {
+@font-face {
+    font-family: "Raleway";
+    src: url("../fonts/raleway/Raleway-VariableFont_wght.ttf")
+        format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Raleway";
+    src: url("../fonts/raleway/Raleway-Italic-VariableFont_wght.ttf")
+        format("truetype");
+    font-weight: 100 900;
+    font-style: italic;
+}* 
+{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -6,7 +21,7 @@
 
 body {
     background-color: #eeeeee;
-    font-family: Arial, sans-serif;
+    font-family: "Raleway", sans-serif;
 }
 
 .cv {
